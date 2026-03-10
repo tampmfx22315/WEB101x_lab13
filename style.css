@@ -1,0 +1,36 @@
+body {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #5a5a5a;
+}
+
+.carousel {
+  margin-bottom: 4rem;
+}
+
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 1;
+}
+
+.carousel-item {
+  height: 32rem;
+}
+
+.bg-img1 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url("img/img1.jpg");
+}
+
+.bg-img2 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url("img/img2.jpg");
+}
+
+.bg-img3 {
+  background-color: #000;
+  background-size: cover;
+  background-image: url("img/img3.jpg");
+}
